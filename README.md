@@ -93,12 +93,19 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Arena Authentication](https://apis.io/security/arena/arena-authentication/)
 - [Arena Domain Security](https://apis.io/security/arena/arena-domain-security/)
 
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Arena Plans Pricing](https://apis.io/plans/arena/arena-plans-pricing/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://arena.im/)
 - [Documentation](https://developers.arena.im/)
+- [Getting started](http://help.arena.im/en/articles/4701776-some-setup-that-might-prevent-users-from-accessing-the-live-chat)
 - [API reference](https://api-docs.arena.im/)
 - [Pricing](https://arena.im/pricing/)
 - [Sign up](https://app.arena.im/auth/create)
@@ -110,7 +117,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 38.5** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 38.5** — thin · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -144,6 +151,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
 
 **Regulatory alignment 19.6** — Horizontal (data, software, accessibility, platform)
 
