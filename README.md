@@ -72,9 +72,32 @@ Arena is an AI-powered audience engagement platform that lets publishers, media 
 
 Everything profiled for Arena is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/arena/](https://apis.io/providers/arena/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (24)
 
 - [Arena Platform API](https://apis.io/apis/arena/arena-platform-api/) — Arena's REST Platform API (V3) for programmatically managing engagement resources — Liveblog, Live Chat, Analytics, Account, Stream, Users, Moderation,…
+- [Arena Actions API](https://apis.io/apis/arena/arena-actions-api/) — The actions API from Arena — 2 operation(s) for actions.
+- [Arena Analytics API](https://apis.io/apis/arena/arena-analytics-api/) — The analytics API from Arena — 1 operation(s) for analytics.
+- [Arena Authentication API](https://apis.io/apis/arena/arena-authentication-api/) — Endpoints for managing OAuth tokens and authentication flows
+- [Arena Bans API](https://apis.io/apis/arena/arena-bans-api/) — The bans API from Arena — 2 operation(s) for bans.
+- [Arena Blogs API](https://apis.io/apis/arena/arena-blogs-api/) — The Blogs API from Arena — 4 operation(s) for blogs.
+- [Arena Channels API](https://apis.io/apis/arena/arena-channels-api/) — The Channels API from Arena — 3 operation(s) for channels.
+- [Arena Chats API](https://apis.io/apis/arena/arena-chats-api/) — The chats API from Arena — 2 operation(s) for chats.
+- [Arena Commerce Ais API](https://apis.io/apis/arena/arena-commerce-ais-api/) — The commerce-ais API from Arena — 1 operation(s) for commerce-ais.
+- [Arena Content Manager API](https://apis.io/apis/arena/arena-content-manager-api/) — The content-manager API from Arena — 1 operation(s) for content-manager.
+- [Arena Dashboard Users API](https://apis.io/apis/arena/arena-dashboard-users-api/) — The dashboard-users API from Arena — 1 operation(s) for dashboard-users.
+- [Arena Message Reports API](https://apis.io/apis/arena/arena-message-reports-api/) — The message-reports API from Arena — 1 operation(s) for message-reports.
+- [Arena Messages API](https://apis.io/apis/arena/arena-messages-api/) — The messages API from Arena — 2 operation(s) for messages.
+- [Arena Moderators API](https://apis.io/apis/arena/arena-moderators-api/) — The moderators API from Arena — 2 operation(s) for moderators.
+- [Arena Organizations API](https://apis.io/apis/arena/arena-organizations-api/) — The organizations API from Arena — 2 operation(s) for organizations.
+- [Arena Poll API](https://apis.io/apis/arena/arena-poll-api/) — The poll API from Arena — 2 operation(s) for poll.
+- [Arena Posts API](https://apis.io/apis/arena/arena-posts-api/) — The posts API from Arena — 3 operation(s) for posts.
+- [Arena Profanities API](https://apis.io/apis/arena/arena-profanities-api/) — Control the auto moderation of profanities
+- [Arena Public API](https://apis.io/apis/arena/arena-public-api/) — The public API from Arena — 2 operation(s) for public.
+- [Arena Sites API](https://apis.io/apis/arena/arena-sites-api/) — The Sites API from Arena — 3 operation(s) for sites.
+- [Arena Sports API](https://apis.io/apis/arena/arena-sports-api/) — The sports API from Arena — 2 operation(s) for sports.
+- [Arena Stream Templates API](https://apis.io/apis/arena/arena-stream-templates-api/) — The stream-templates API from Arena — 3 operation(s) for stream-templates.
+- [Arena Tags API](https://apis.io/apis/arena/arena-tags-api/) — The tags API from Arena — 1 operation(s) for tags.
+- [Arena Users API](https://apis.io/apis/arena/arena-users-api/) — Endpoints for managing users
 
 ### Published properties
 
@@ -85,6 +108,24 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 Event-driven and webhook contracts.
 
 - [Arena Webhooks](https://apis.io/asyncapis/arena/arena-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Arena Agentic Access](https://apis.io/agentic-access/arena/arena-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Arena Context](https://apis.io/jsonld/arena/arena-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Arena API Rules](https://apis.io/rules/arena/arena-rules/)
 
 #### Security (2)
 
@@ -117,18 +158,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 38.5** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 38.7** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
 | Contract quality | 39.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 52.4 |
-| Access clarity | 44.7 |
+| Access clarity | 48.9 |
 
-**Agent readiness 19.8** — agent-aware
+**Agent readiness 19.4** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -141,7 +182,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -153,8 +194,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 19.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 13.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/arena/](https://apis.io/providers/arena/).
 
